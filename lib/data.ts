@@ -87,7 +87,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Three.js"],
     githubUrl: "https://github.com/Saint0999/corus",
     liveUrl: "https://corus-ecru.vercel.app/",
-    image: "/projects/corus.png",
+    image: "/projects/corus-demo.png",
   },
 ];
 
