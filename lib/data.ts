@@ -64,8 +64,6 @@ export const projects: Project[] = [
     image: "/projects/invariant.webp",
   },
   {
-    // No liveUrl: the linear-clone-beta deployment still serves the default
-    // create-next-app scaffold, so linking it would misrepresent the work.
     title: "Linear Clone",
     description:
       "A recreation of the Linear marketing homepage aimed at the feel rather than just the layout: inertial scrolling, scroll-triggered reveals, and small mock-UI interactions.",
@@ -81,6 +79,15 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Saint0999/Forecastly",
     liveUrl: "https://forecastly-kappa.vercel.app/",
     image: "/projects/forecastly.webp",
+  },
+  {
+    title: "Corus",
+    description:
+      "A premium mechanical keyboard product page showcasing refined product design, interactive customization, and a luxury-focused shopping experience.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Three.js"],
+    githubUrl: "https://github.com/Saint0999/corus",
+    liveUrl: "https://corus-ecru.vercel.app/",
+    image: "/projects/corus.png",
   },
 ];
 
