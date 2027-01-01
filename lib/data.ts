@@ -89,6 +89,15 @@ export const projects: Project[] = [
     liveUrl: "https://corus-ecru.vercel.app/",
     image: "/projects/corus-demo.png",
   },
+  {
+    title: "Revnet",
+    description:
+      "A streamlined financial management dashboard helping businesses track expenses, monitor cash flow, and gain insights into their financial performance.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    githubUrl: "https://github.com/Saint0999/RevNet",
+    liveUrl: "https://revnet-pi.vercel.app/dashboard",
+    image: "/projects/revnet-demo.png",
+  },
 ];
 
 /*
