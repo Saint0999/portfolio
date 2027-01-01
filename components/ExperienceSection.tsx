@@ -16,7 +16,7 @@ export default function ExperienceSection() {
           Available
         </p>
         <p className="mt-5 max-w-xl font-display text-2xl leading-snug text-paper sm:mt-0 sm:text-3xl">
-          Currently seeking frontend and Web3 engineering roles. Internships,
+          Currently seeking engineering roles. Internships,
           contract work, or a first full-time seat on a product team.
         </p>
       </div>

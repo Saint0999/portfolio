@@ -8,6 +8,7 @@ import {
   siTailwindcss,
   siThreedotjs,
   siTypescript,
+  siSolidity,
 } from "simple-icons";
 import type { Project, Skill, SocialLink } from "./types";
 
@@ -43,6 +44,7 @@ export const skills: Skill[] = [
   { name: siNextdotjs.title, path: siNextdotjs.path },
   { name: siTailwindcss.title, path: siTailwindcss.path },
   { name: siGit.title, path: siGit.path },
+  { name: siSolidity.title, path: siSolidity.path},
 ];
 
 export const projects: Project[] = [
